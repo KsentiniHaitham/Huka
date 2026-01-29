@@ -1,0 +1,7 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+huka.peerduck.com	TRUE	/	FALSE	1999999999	woocommerce_items_in_cart	1
+huka.peerduck.com	TRUE	/	FALSE	1999999999	wp_woocommerce_session_3846fa93f1f6fbe57dc4978d43b8f37f	t_fcb304c3ed9a4fe44287589c5e0b49%7C%7C1769873960%7C%7C1769870360%7C%7C28acabad5a559ce56f903f07824f8a68
+huka.peerduck.com	TRUE	/	FALSE	1999999999	wordpress_test_cookie	WP%20Cookie%20check
+huka.peerduck.com	TRUE	/	FALSE	1999999999	woocommerce_cart_hash	fbd9d759edef140d4964a4d5f112ed2a
+
